@@ -1,0 +1,5 @@
+name: "video_prompt_reverse"
+title: "Video Prompt Reverse Engineering"
+description: "Reverse-engineer a reference video into a reusable generation prompt with shot list, style and music direction, for swapping products (视频提示词反推)."
+category: "Media"
+include_in_prompt: true
